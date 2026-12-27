@@ -3,8 +3,8 @@
   <h1>Yiğit Berkay Altın</h1>
   <p><strong>Software Engineering · Code, design & curiosity</strong></p>
   <p>
-    <a href="https://yigit.vercel.app"><strong>◈ Portfolio</strong></a> &nbsp; · &nbsp;
-    <a href="https://www.linkedin.com/in/yigitberkayaltin/"><strong>LinkedIn ↗</strong></a>
+    <a href="https://yigit.vercel.app"><strong>Website</strong></a> &nbsp; | &nbsp;
+    <a href="https://www.linkedin.com/in/yigitberkayaltin/"><strong>LinkedIn</strong></a>
   </p>
 </div>
 
