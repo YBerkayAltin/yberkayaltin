@@ -4,6 +4,7 @@
   <p><strong>Software Engineering · Code, design & curiosity</strong></p>
   <p>
     <a href="https://yigit.vercel.app"><strong>Website</strong></a> &nbsp; | &nbsp;
+    <a href="mailto:y.berkayaltin@gmail.com"><strong>Email</strong></a> &nbsp; | &nbsp;
     <a href="https://www.linkedin.com/in/yigitberkayaltin/"><strong>LinkedIn</strong></a>
   </p>
 </div>
