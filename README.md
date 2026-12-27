@@ -28,9 +28,9 @@ I'm a Software Engineering student, interested in building practical software, e
 ## GitHub activity
 
 <div align="center">
-  <img width="100%" src="activity.svg" alt="Public GitHub snapshot: 16 public repositories, 2 featured projects, 52 starred repositories. December 27, 2026." />
+  <img width="100%" src="activity.svg" alt="GitHub statistics: public repositories, non-fork projects, and starred public repositories." />
   <br />
-  <sub>Public repository snapshot · Live contribution history below</sub>
+  <sub>Public GitHub data · Automatically refreshed every 6 hours</sub>
 </div>
 
 ---
