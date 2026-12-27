@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="bg.png" alt="Pixel art banner" style="width:100%;height:250px;" />
+  <img src="revised-banner.png" alt="Panoramic underwater pixel art" width="100%" />
   <h1>Yiğit Berkay Altın</h1>
   <p><strong>Software Engineering · Code, design & curiosity</strong></p>
   <p>
@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a Software Engineering student at Samsun University, interested in building practical software, exploring AI and connecting technology with creative ideas.
+I'm a Software Engineering student, interested in building practical software, exploring AI and connecting technology with creative ideas.
 
 **Currently exploring:** AI & machine learning · Web development · Open source · Digital design
 
